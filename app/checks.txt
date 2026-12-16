@@ -1,0 +1,3 @@
+72/72 routes, QR counts OK
+73
+rename, source, external target ignored, escaping, 6 expected 404, 410, fixed IDs, #73 OK

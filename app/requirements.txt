@@ -1,0 +1,4 @@
+pillow==13.0.0
+PyMuPDF==1.26.6
+qrcode==8.3
+zxing-cpp==3.2.2
